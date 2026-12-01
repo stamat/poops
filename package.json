@@ -59,10 +59,10 @@
   "dependencies": {
     "argoyle": "^1.0.0",
     "book-of-spells": "^2.5.0",
-    "chokidar": "^5.0.0",
+    "chokidar": "^6.0.0",
     "dayjs": "^1.11.19",
     "esbuild": "^0.28.1",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "highlight.js": "^11.11.1",
     "liquidjs": "^10.24.0",
     "marked": "^18.0.6",
